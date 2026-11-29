@@ -37,11 +37,14 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
     <Reference Include="System">
       <HintPath>..\..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll</HintPath>
     </Reference>
     <Reference Include="System.Core" />
     <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Xaml" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -51,6 +54,7 @@
     <Reference Include="System.Net.Http" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Applications\Application Types\frmEditApplicationType.cs">
@@ -70,6 +74,18 @@
     </Compile>
     <Compile Include="Applications\Controls\ctrlApplicationInfo.Designer.cs">
       <DependentUpon>ctrlApplicationInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\International Applications\frmIssueInternationalDrivingLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\International Applications\frmIssueInternationalDrivingLicense.Designer.cs">
+      <DependentUpon>frmIssueInternationalDrivingLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\International Applications\frmListInternationalLicenseApplications.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\International Applications\frmListInternationalLicenseApplications.Designer.cs">
+      <DependentUpon>frmListInternationalLicenseApplications.cs</DependentUpon>
     </Compile>
     <Compile Include="Applications\Local Driving License\Controls\ctrlLocalApplicationInfo.cs">
       <SubType>UserControl</SubType>
@@ -105,6 +121,12 @@
     <Compile Include="GLobal Classes\clsGlobalInfo.cs" />
     <Compile Include="GLobal Classes\clsUtil.cs" />
     <Compile Include="GLobal Classes\clsValidation.cs" />
+    <Compile Include="License\Local License\Controls\ctrlInternationalLicenseInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="License\Local License\Controls\ctrlInternationalLicenseInfo.Designer.cs">
+      <DependentUpon>ctrlInternationalLicenseInfo.cs</DependentUpon>
+    </Compile>
     <Compile Include="License\frmIssueLicenseFirstTime.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -117,11 +139,23 @@
     <Compile Include="License\frmShowPersonLicenseHistory.Designer.cs">
       <DependentUpon>frmShowPersonLicenseHistory.cs</DependentUpon>
     </Compile>
+    <Compile Include="License\Local License\Controls\ctrlLocalDrivingLicenseApplicationWithFilter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="License\Local License\Controls\ctrlLocalDrivingLicenseApplicationWithFilter.Designer.cs">
+      <DependentUpon>ctrlLocalDrivingLicenseApplicationWithFilter.cs</DependentUpon>
+    </Compile>
     <Compile Include="License\Local License\Controls\ctrlShowLocalDrivingLicense.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="License\Local License\Controls\ctrlShowLocalDrivingLicense.Designer.cs">
       <DependentUpon>ctrlShowLocalDrivingLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Local License\frmShowInternationalLicenseInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Local License\frmShowInternationalLicenseInfo.Designer.cs">
+      <DependentUpon>frmShowInternationalLicenseInfo.cs</DependentUpon>
     </Compile>
     <Compile Include="License\Local License\frmShowLicenseInfo.cs">
       <SubType>Form</SubType>
@@ -248,6 +282,12 @@
     <EmbeddedResource Include="Applications\Controls\ctrlApplicationInfo.resx">
       <DependentUpon>ctrlApplicationInfo.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Applications\International Applications\frmIssueInternationalDrivingLicense.resx">
+      <DependentUpon>frmIssueInternationalDrivingLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\International Applications\frmListInternationalLicenseApplications.resx">
+      <DependentUpon>frmListInternationalLicenseApplications.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Applications\Local Driving License\Controls\ctrlLocalApplicationInfo.resx">
       <DependentUpon>ctrlLocalApplicationInfo.cs</DependentUpon>
     </EmbeddedResource>
@@ -263,14 +303,23 @@
     <EmbeddedResource Include="Drivers\frmListDrivers.resx">
       <DependentUpon>frmListDrivers.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="License\Local License\Controls\ctrlInternationalLicenseInfo.resx">
+      <DependentUpon>ctrlInternationalLicenseInfo.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="License\frmIssueLicenseFirstTime.resx">
       <DependentUpon>frmIssueLicenseFirstTime.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="License\frmShowPersonLicenseHistory.resx">
       <DependentUpon>frmShowPersonLicenseHistory.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="License\Local License\Controls\ctrlLocalDrivingLicenseApplicationWithFilter.resx">
+      <DependentUpon>ctrlLocalDrivingLicenseApplicationWithFilter.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="License\Local License\Controls\ctrlShowLocalDrivingLicense.resx">
       <DependentUpon>ctrlShowLocalDrivingLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Local License\frmShowInternationalLicenseInfo.resx">
+      <DependentUpon>frmShowInternationalLicenseInfo.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="License\Local License\frmShowLicenseInfo.resx">
       <DependentUpon>frmShowLicenseInfo.cs</DependentUpon>
@@ -679,6 +728,7 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="License\Controls\" />
+    <Folder Include="License\InternationalLicense\Controls\" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\License View 327.png" />
@@ -703,6 +753,18 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\PersonLicenseHistory 512.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\License View 329.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\License View 3210.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\License View 3211.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\International 322.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

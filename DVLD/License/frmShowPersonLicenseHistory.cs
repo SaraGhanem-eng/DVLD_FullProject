@@ -16,7 +16,7 @@ namespace DVLD.License
     public partial class frmShowPersonLicenseHistory : Form
     {
         private int _PersonID;
-        public frmShowPersonLicenseHistory(int PersonID )
+        public frmShowPersonLicenseHistory(int PersonID)
         {
             InitializeComponent();
             _PersonID = PersonID;
@@ -28,21 +28,24 @@ namespace DVLD.License
                 return;
 
             dgvLocalLicensesHistory.DataSource = clsLicense.GetDriverLicenses(Driver.DriverID);
+            dgvInternationalLicensesHistory.DataSource = clsInternationalDrivingLicense.GetDriverInternationalLicenses(Driver.DriverID);
+
+
             lblLocalLicensesRecords.Text = dgvLocalLicensesHistory.Rows.Count.ToString();
+            lblInternationalLicensesRecords.Text = dgvInternationalLicensesHistory.Rows.Count.ToString();
 
 
-     
         }
 
         private void frmShowPersonLicenseHistory_Load(object sender, EventArgs e)
         {
             clsPerson _Person = clsPerson.Find(_PersonID);
-            if (_Person == null )
+            if (_Person == null)
             {
                 MessageBox.Show("This Person Is Not Exist ! ");
                 this.Close();
                 return;
-            }    
+            }
             ctrlPersonCardWithFilter1.LoadPersonInfo(_PersonID);
             ctrlPersonCardWithFilter1.FilterEnabled = false;
 
@@ -70,7 +73,27 @@ namespace DVLD.License
 
             }
 
-            //dgvInternationalLicensesHistory.DataSource = 
+            if (dgvInternationalLicensesHistory.Rows.Count > 0)
+            {
+                dgvInternationalLicensesHistory.Columns[0].HeaderText = "Int.License ID";
+                dgvInternationalLicensesHistory.Columns[0].Width = 160;
+
+                dgvInternationalLicensesHistory.Columns[1].HeaderText = "Application ID";
+                dgvInternationalLicensesHistory.Columns[1].Width = 130;
+
+                dgvInternationalLicensesHistory.Columns[2].HeaderText = "L.License ID";
+                dgvInternationalLicensesHistory.Columns[2].Width = 130;
+
+                dgvInternationalLicensesHistory.Columns[3].HeaderText = "Issue Date";
+                dgvInternationalLicensesHistory.Columns[3].Width = 180;
+
+                dgvInternationalLicensesHistory.Columns[4].HeaderText = "Expiration Date";
+                dgvInternationalLicensesHistory.Columns[4].Width = 180;
+
+                dgvInternationalLicensesHistory.Columns[5].HeaderText = "Is Active";
+                dgvInternationalLicensesHistory.Columns[5].Width = 120;
+
+            }
 
         }
 
@@ -80,6 +103,18 @@ namespace DVLD.License
             if (LicenseID != -1)
             {
                 frmShowLicenseInfo frm = new frmShowLicenseInfo(LicenseID);
+                frm.ShowDialog();
+
+            }
+        }
+
+
+        private void InternationalLicenseHistorytoolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            int LicenseID = (int)dgvInternationalLicensesHistory.CurrentRow.Cells[0].Value;
+            if (LicenseID != -1)
+            {
+                frmShowInternationalLicenseInfo frm = new frmShowInternationalLicenseInfo(LicenseID);
                 frm.ShowDialog();
 
             }

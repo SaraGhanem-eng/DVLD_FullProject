@@ -34,6 +34,22 @@ namespace DVLD.License
                 this.Close();
                 return;
             }
+            if (!_LocalDrivingLicenseApplicationInfo.DoesPassAllTests())
+            {
+
+                MessageBox.Show("Person Should Pass All Tests First.", "Not Allowed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                this.Close();
+                return;
+            }
+            int LicenseID = _LocalDrivingLicenseApplicationInfo.GetActiveLicenseID();
+            if (LicenseID != -1)
+            {
+
+                MessageBox.Show("Person already has License before with License ID=" + LicenseID.ToString(), "Not Allowed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                this.Close();
+                return;
+
+            }
             ctrlLocalApplicationInfo1.LoadLocalDrivingApplicationInfo(_LocalDrivingLicenseApplicationID);
         }
 

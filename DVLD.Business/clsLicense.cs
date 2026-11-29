@@ -34,6 +34,11 @@ namespace DVLD.Business
         {
             get { return GetIssueReasonText(this.IssueReason); }
         }
+        // this should be updated ###
+        public bool IsDetained
+        {
+            get { return false; }
+        }
 
         public static string GetIssueReasonText(enIssueReason IssueReason)
         {
