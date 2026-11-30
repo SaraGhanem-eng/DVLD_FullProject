@@ -1,5 +1,6 @@
 ﻿using DVLD.Business;
 using DVLD.Classes;
+using DVLD.License;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -126,11 +127,11 @@ namespace DVLD.Drivers
 
         private void showPersonLicenseHistoryToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            //int PersonID = (int)dgvDrivers.CurrentRow.Cells[1].Value;
+            int PersonID = (int)dgvDrivers.CurrentRow.Cells[1].Value;
 
 
-            //frmShowPersonLicenseHistory frm = new frmShowPersonLicenseHistory(PersonID);
-            //frm.ShowDialog();
+            frmShowPersonLicenseHistory frm = new frmShowPersonLicenseHistory(PersonID);
+            frm.ShowDialog();
         }
 
         private void txtFilterValue_KeyPress(object sender, KeyPressEventArgs e)

@@ -111,6 +111,7 @@
             // 
             // tpLocalLicenses
             // 
+            this.tpLocalLicenses.BackColor = System.Drawing.Color.FloralWhite;
             this.tpLocalLicenses.Controls.Add(this.label1);
             this.tpLocalLicenses.Controls.Add(this.lblLocalLicensesRecords);
             this.tpLocalLicenses.Controls.Add(this.label2);
@@ -121,7 +122,6 @@
             this.tpLocalLicenses.Size = new System.Drawing.Size(968, 210);
             this.tpLocalLicenses.TabIndex = 0;
             this.tpLocalLicenses.Text = "Local";
-            this.tpLocalLicenses.UseVisualStyleBackColor = true;
             // 
             // label1
             // 
@@ -158,10 +158,11 @@
             this.dgvLocalLicensesHistory.AllowUserToAddRows = false;
             this.dgvLocalLicensesHistory.AllowUserToDeleteRows = false;
             this.dgvLocalLicensesHistory.AllowUserToResizeRows = false;
-            this.dgvLocalLicensesHistory.BackgroundColor = System.Drawing.Color.White;
+            this.dgvLocalLicensesHistory.BackgroundColor = System.Drawing.Color.FloralWhite;
             this.dgvLocalLicensesHistory.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvLocalLicensesHistory.ContextMenuStrip = this.cmsLocalLicenseHistory;
             this.dgvLocalLicensesHistory.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
+            this.dgvLocalLicensesHistory.GridColor = System.Drawing.Color.FloralWhite;
             this.dgvLocalLicensesHistory.Location = new System.Drawing.Point(7, 43);
             this.dgvLocalLicensesHistory.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.dgvLocalLicensesHistory.MultiSelect = false;
@@ -198,6 +199,7 @@
             // 
             // tbInternationalLicenses
             // 
+            this.tbInternationalLicenses.BackColor = System.Drawing.Color.FloralWhite;
             this.tbInternationalLicenses.Controls.Add(this.label3);
             this.tbInternationalLicenses.Controls.Add(this.lblInternationalLicensesRecords);
             this.tbInternationalLicenses.Controls.Add(this.label5);
@@ -208,7 +210,6 @@
             this.tbInternationalLicenses.Size = new System.Drawing.Size(968, 210);
             this.tbInternationalLicenses.TabIndex = 1;
             this.tbInternationalLicenses.Text = "International";
-            this.tbInternationalLicenses.UseVisualStyleBackColor = true;
             // 
             // label3
             // 
@@ -244,7 +245,7 @@
             this.dgvInternationalLicensesHistory.AllowUserToAddRows = false;
             this.dgvInternationalLicensesHistory.AllowUserToDeleteRows = false;
             this.dgvInternationalLicensesHistory.AllowUserToResizeRows = false;
-            this.dgvInternationalLicensesHistory.BackgroundColor = System.Drawing.Color.White;
+            this.dgvInternationalLicensesHistory.BackgroundColor = System.Drawing.Color.FloralWhite;
             this.dgvInternationalLicensesHistory.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvInternationalLicensesHistory.ContextMenuStrip = this.cmsInterenationalLicenseHistory;
             this.dgvInternationalLicensesHistory.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
@@ -271,15 +272,14 @@
             this.cmsInterenationalLicenseHistory.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.InternationalLicenseHistorytoolStripMenuItem});
             this.cmsInterenationalLicenseHistory.Name = "cmsLocalLicenseHistory";
-            this.cmsInterenationalLicenseHistory.Size = new System.Drawing.Size(197, 64);
-
+            this.cmsInterenationalLicenseHistory.Size = new System.Drawing.Size(186, 42);
             // 
             // InternationalLicenseHistorytoolStripMenuItem
             // 
             this.InternationalLicenseHistorytoolStripMenuItem.Image = global::DVLD.Properties.Resources.License_View_32;
             this.InternationalLicenseHistorytoolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.InternationalLicenseHistorytoolStripMenuItem.Name = "InternationalLicenseHistorytoolStripMenuItem";
-            this.InternationalLicenseHistorytoolStripMenuItem.Size = new System.Drawing.Size(196, 38);
+            this.InternationalLicenseHistorytoolStripMenuItem.Size = new System.Drawing.Size(185, 38);
             this.InternationalLicenseHistorytoolStripMenuItem.Text = "Show License Info";
             this.InternationalLicenseHistorytoolStripMenuItem.Click += new System.EventHandler(this.InternationalLicenseHistorytoolStripMenuItem_Click);
             // 
@@ -325,14 +325,16 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.White;
+            this.BackColor = System.Drawing.Color.FloralWhite;
             this.ClientSize = new System.Drawing.Size(1029, 713);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.ctrlPersonCardWithFilter1);
             this.Controls.Add(this.pbPersonImage);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmShowPersonLicenseHistory";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "frmShowPersonLicenseHistory";
             this.Load += new System.EventHandler(this.frmShowPersonLicenseHistory_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pbPersonImage)).EndInit();

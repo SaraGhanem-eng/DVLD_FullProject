@@ -577,7 +577,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.White;
+            this.BackColor = System.Drawing.Color.FloralWhite;
             this.ClientSize = new System.Drawing.Size(864, 462);
             this.Controls.Add(this.btnSave);
             this.Controls.Add(this.btnClose);
@@ -588,6 +588,7 @@
             this.Controls.Add(this.lblAddUpdate);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmAdd_EditPersonInfo";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Add Or Edit PersonInfo";
             this.Load += new System.EventHandler(this.frmAdd_EditPersonInfo_Load);
             this.panel1.ResumeLayout(false);

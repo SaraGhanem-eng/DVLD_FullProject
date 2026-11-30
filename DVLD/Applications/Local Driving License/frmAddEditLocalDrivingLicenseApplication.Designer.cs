@@ -65,7 +65,7 @@
             // 
             this.lblAddUpdate.AutoSize = true;
             this.lblAddUpdate.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAddUpdate.ForeColor = System.Drawing.Color.Maroon;
+            this.lblAddUpdate.ForeColor = System.Drawing.Color.Teal;
             this.lblAddUpdate.Location = new System.Drawing.Point(121, 9);
             this.lblAddUpdate.Name = "lblAddUpdate";
             this.lblAddUpdate.Size = new System.Drawing.Size(664, 45);
@@ -85,6 +85,7 @@
             // 
             // tabPage1
             // 
+            this.tabPage1.BackColor = System.Drawing.Color.FloralWhite;
             this.tabPage1.Controls.Add(this.btnNext);
             this.tabPage1.Controls.Add(this.ctrlPersonCardWithFilter1);
             this.tabPage1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -94,7 +95,6 @@
             this.tabPage1.Size = new System.Drawing.Size(857, 447);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Text = "Person Info";
-            this.tabPage1.UseVisualStyleBackColor = true;
             // 
             // btnNext
             // 
@@ -124,6 +124,7 @@
             // 
             // tabPage2
             // 
+            this.tabPage2.BackColor = System.Drawing.Color.FloralWhite;
             this.tabPage2.Controls.Add(this.pictureBox2);
             this.tabPage2.Controls.Add(this.pictureBox1);
             this.tabPage2.Controls.Add(this.label1);
@@ -145,7 +146,6 @@
             this.tabPage2.Size = new System.Drawing.Size(857, 447);
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Text = "Application Info";
-            this.tabPage2.UseVisualStyleBackColor = true;
             // 
             // pictureBox2
             // 
@@ -342,12 +342,15 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoValidate = System.Windows.Forms.AutoValidate.EnableAllowFocusChange;
+            this.BackColor = System.Drawing.Color.FloralWhite;
             this.ClientSize = new System.Drawing.Size(915, 589);
             this.Controls.Add(this.btnSave);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.tabControl1);
             this.Controls.Add(this.lblAddUpdate);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmAddEditLocalDrivingLicenseApplication";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Add / Edit Local Driving License Application";
             this.Activated += new System.EventHandler(this.frmAddEditLocalDrivingLicenseApplication_Activated);
             this.Load += new System.EventHandler(this.frmAddEditLocalDrivingLicenseApplication_Load);

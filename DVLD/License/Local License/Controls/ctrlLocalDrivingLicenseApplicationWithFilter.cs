@@ -16,6 +16,12 @@ namespace DVLD.License.Local_License.Controls
     {
         private int _LicenseID;
 
+        private clsLicense _LicenseInfo;
+
+        public clsLicense SelectedLicenseInfo
+        {
+            get { return _LicenseInfo; }
+        }
         public event Action<int> OnLicenseSearchCompleted;
         public ctrlLocalDrivingLicenseApplicationWithFilter()
         {
@@ -39,6 +45,7 @@ namespace DVLD.License.Local_License.Controls
             ctrlShowLocalDrivingLicense1.LoadInfo(LicenseID);
 
             _LicenseID = LicenseID;
+            _LicenseInfo = license;
 
             OnLicenseSearchCompleted?.Invoke(_LicenseID);
         }
@@ -92,11 +99,14 @@ namespace DVLD.License.Local_License.Controls
             if (license != null)
             {
                 ctrlShowLocalDrivingLicense1.LoadInfo(_LicenseID);
+                _LicenseInfo = license;
                 // fire the event with this License ID 
             }
             else
             {
                 MessageBox.Show("License With ID " + _LicenseID + " is Not Exist", "Error ", MessageBoxButtons.OK, MessageBoxIcon.Stop);
+                _LicenseID = -1;
+                _LicenseInfo = null;
                 // fire the event with ID = -1 indecate to unfound License
             }
             OnLicenseSearchCompleted?.Invoke(_LicenseID);

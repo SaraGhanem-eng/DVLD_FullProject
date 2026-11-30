@@ -48,6 +48,7 @@
             // 
             // txtNotes
             // 
+            this.txtNotes.BackColor = System.Drawing.Color.FloralWhite;
             this.txtNotes.Location = new System.Drawing.Point(92, 400);
             this.txtNotes.Multiline = true;
             this.txtNotes.Name = "txtNotes";
@@ -108,7 +109,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.White;
+            this.BackColor = System.Drawing.Color.FloralWhite;
             this.ClientSize = new System.Drawing.Size(829, 531);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.btnIssue);
@@ -116,7 +117,9 @@
             this.Controls.Add(this.txtNotes);
             this.Controls.Add(this.Next);
             this.Controls.Add(this.ctrlLocalApplicationInfo1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmIssueLicenseFirstTime";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Issue License For The FirstTime";
             this.Load += new System.EventHandler(this.frmIssueLicenseFirstTime_Load);
             this.ResumeLayout(false);

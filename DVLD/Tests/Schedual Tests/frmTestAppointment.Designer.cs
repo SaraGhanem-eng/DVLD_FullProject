@@ -36,12 +36,12 @@
             this.label2 = new System.Windows.Forms.Label();
             this.dgvLicenseTestAppointments = new System.Windows.Forms.DataGridView();
             this.cmsApplications = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.takeTestToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.ctrlLocalApplicationInfo1 = new DVLD.Applications.Local_Driving_License.Controls.ctrlLocalApplicationInfo();
             this.button1 = new System.Windows.Forms.Button();
             this.btnAddNewAppointment = new System.Windows.Forms.Button();
+            this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.takeTestToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.PBTestType = new System.Windows.Forms.PictureBox();
-            this.ctrlLocalApplicationInfo1 = new DVLD.Applications.Local_Driving_License.Controls.ctrlLocalApplicationInfo();
             ((System.ComponentModel.ISupportInitialize)(this.dgvLicenseTestAppointments)).BeginInit();
             this.cmsApplications.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.PBTestType)).BeginInit();
@@ -51,7 +51,7 @@
             // 
             this.lblTestType.AutoSize = true;
             this.lblTestType.Font = new System.Drawing.Font("Microsoft Sans Serif", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTestType.ForeColor = System.Drawing.Color.DarkRed;
+            this.lblTestType.ForeColor = System.Drawing.Color.Teal;
             this.lblTestType.Location = new System.Drawing.Point(321, -1);
             this.lblTestType.Name = "lblTestType";
             this.lblTestType.Size = new System.Drawing.Size(183, 42);
@@ -92,7 +92,7 @@
             this.dgvLicenseTestAppointments.AllowUserToAddRows = false;
             this.dgvLicenseTestAppointments.AllowUserToDeleteRows = false;
             this.dgvLicenseTestAppointments.AllowUserToResizeRows = false;
-            this.dgvLicenseTestAppointments.BackgroundColor = System.Drawing.Color.White;
+            this.dgvLicenseTestAppointments.BackgroundColor = System.Drawing.Color.FloralWhite;
             this.dgvLicenseTestAppointments.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvLicenseTestAppointments.ContextMenuStrip = this.cmsApplications;
             this.dgvLicenseTestAppointments.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
@@ -122,23 +122,12 @@
             this.cmsApplications.Name = "contextMenuStrip1";
             this.cmsApplications.Size = new System.Drawing.Size(139, 80);
             // 
-            // editToolStripMenuItem
+            // ctrlLocalApplicationInfo1
             // 
-            this.editToolStripMenuItem.Image = global::DVLD.Properties.Resources.edit_32;
-            this.editToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.editToolStripMenuItem.Name = "editToolStripMenuItem";
-            this.editToolStripMenuItem.Size = new System.Drawing.Size(138, 38);
-            this.editToolStripMenuItem.Text = "&Edit";
-            this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
-            // 
-            // takeTestToolStripMenuItem
-            // 
-            this.takeTestToolStripMenuItem.Image = global::DVLD.Properties.Resources.Test_32;
-            this.takeTestToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.takeTestToolStripMenuItem.Name = "takeTestToolStripMenuItem";
-            this.takeTestToolStripMenuItem.Size = new System.Drawing.Size(138, 38);
-            this.takeTestToolStripMenuItem.Text = "Take Test";
-            this.takeTestToolStripMenuItem.Click += new System.EventHandler(this.takeTestToolStripMenuItem_Click);
+            this.ctrlLocalApplicationInfo1.Location = new System.Drawing.Point(10, 129);
+            this.ctrlLocalApplicationInfo1.Name = "ctrlLocalApplicationInfo1";
+            this.ctrlLocalApplicationInfo1.Size = new System.Drawing.Size(838, 338);
+            this.ctrlLocalApplicationInfo1.TabIndex = 0;
             // 
             // button1
             // 
@@ -166,6 +155,24 @@
             this.btnAddNewAppointment.UseVisualStyleBackColor = true;
             this.btnAddNewAppointment.Click += new System.EventHandler(this.btnAddNewAppointment_Click);
             // 
+            // editToolStripMenuItem
+            // 
+            this.editToolStripMenuItem.Image = global::DVLD.Properties.Resources.edit_32;
+            this.editToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.editToolStripMenuItem.Name = "editToolStripMenuItem";
+            this.editToolStripMenuItem.Size = new System.Drawing.Size(138, 38);
+            this.editToolStripMenuItem.Text = "&Edit";
+            this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
+            // 
+            // takeTestToolStripMenuItem
+            // 
+            this.takeTestToolStripMenuItem.Image = global::DVLD.Properties.Resources.Test_32;
+            this.takeTestToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.takeTestToolStripMenuItem.Name = "takeTestToolStripMenuItem";
+            this.takeTestToolStripMenuItem.Size = new System.Drawing.Size(138, 38);
+            this.takeTestToolStripMenuItem.Text = "Take Test";
+            this.takeTestToolStripMenuItem.Click += new System.EventHandler(this.takeTestToolStripMenuItem_Click);
+            // 
             // PBTestType
             // 
             this.PBTestType.Image = global::DVLD.Properties.Resources.Written_Test_512;
@@ -176,18 +183,11 @@
             this.PBTestType.TabIndex = 1;
             this.PBTestType.TabStop = false;
             // 
-            // ctrlLocalApplicationInfo1
-            // 
-            this.ctrlLocalApplicationInfo1.Location = new System.Drawing.Point(10, 129);
-            this.ctrlLocalApplicationInfo1.Name = "ctrlLocalApplicationInfo1";
-            this.ctrlLocalApplicationInfo1.Size = new System.Drawing.Size(838, 338);
-            this.ctrlLocalApplicationInfo1.TabIndex = 0;
-            // 
             // frmTestAppointment
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.White;
+            this.BackColor = System.Drawing.Color.FloralWhite;
             this.ClientSize = new System.Drawing.Size(829, 709);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.btnAddNewAppointment);
@@ -198,7 +198,9 @@
             this.Controls.Add(this.lblTestType);
             this.Controls.Add(this.PBTestType);
             this.Controls.Add(this.ctrlLocalApplicationInfo1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmTestAppointment";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "frmTestAppointment";
             this.Load += new System.EventHandler(this.frmTestAppointment_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvLicenseTestAppointments)).EndInit();

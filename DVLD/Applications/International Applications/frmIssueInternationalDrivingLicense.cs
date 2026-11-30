@@ -72,7 +72,7 @@ namespace DVLD.Applications
                 return;
             }
 
-            if (!license.IsDetained)
+            if (license.IsDetained)
             {
                 MessageBox.Show("This license is Detained !" , "Not Allowed !", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
@@ -177,6 +177,11 @@ namespace DVLD.Applications
         {
             frmShowInternationalLicenseInfo frm = new frmShowInternationalLicenseInfo(_InternationalLicenseID);
             frm.ShowDialog();
+        }
+
+        private void ctrlLocalDrivingLicenseApplicationWithFilter1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

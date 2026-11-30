@@ -32,11 +32,11 @@
             this.lblNumOfRecords = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.dgvTestTypes = new System.Windows.Forms.DataGridView();
-            this.label1 = new System.Windows.Forms.Label();
             this.cmsManageTestsTypes = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.label1 = new System.Windows.Forms.Label();
             this.btnClose = new System.Windows.Forms.Button();
             this.pbPersonImage = new System.Windows.Forms.PictureBox();
-            this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.dgvTestTypes)).BeginInit();
             this.cmsManageTestsTypes.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbPersonImage)).BeginInit();
@@ -64,7 +64,7 @@
             // 
             // dgvTestTypes
             // 
-            this.dgvTestTypes.BackgroundColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.dgvTestTypes.BackgroundColor = System.Drawing.Color.FloralWhite;
             this.dgvTestTypes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvTestTypes.ContextMenuStrip = this.cmsManageTestsTypes;
             this.dgvTestTypes.Location = new System.Drawing.Point(32, 210);
@@ -72,23 +72,32 @@
             this.dgvTestTypes.Size = new System.Drawing.Size(641, 264);
             this.dgvTestTypes.TabIndex = 96;
             // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label1.Location = new System.Drawing.Point(249, 162);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(230, 32);
-            this.label1.TabIndex = 95;
-            this.label1.Text = "Manage Test Types";
-            // 
             // cmsManageTestsTypes
             // 
             this.cmsManageTestsTypes.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.editToolStripMenuItem});
             this.cmsManageTestsTypes.Name = "cmsManageApplicationTypes";
             this.cmsManageTestsTypes.Size = new System.Drawing.Size(172, 28);
+            // 
+            // editToolStripMenuItem
+            // 
+            this.editToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.editToolStripMenuItem.Image = global::DVLD.Properties.Resources.edit_323;
+            this.editToolStripMenuItem.Name = "editToolStripMenuItem";
+            this.editToolStripMenuItem.Size = new System.Drawing.Size(171, 24);
+            this.editToolStripMenuItem.Text = " Edit Test Type";
+            this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.Teal;
+            this.label1.Location = new System.Drawing.Point(249, 162);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(230, 32);
+            this.label1.TabIndex = 95;
+            this.label1.Text = "Manage Test Types";
             // 
             // btnClose
             // 
@@ -119,19 +128,11 @@
             this.pbPersonImage.TabIndex = 94;
             this.pbPersonImage.TabStop = false;
             // 
-            // editToolStripMenuItem
-            // 
-            this.editToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.editToolStripMenuItem.Image = global::DVLD.Properties.Resources.edit_323;
-            this.editToolStripMenuItem.Name = "editToolStripMenuItem";
-            this.editToolStripMenuItem.Size = new System.Drawing.Size(171, 24);
-            this.editToolStripMenuItem.Text = " Edit Test Type";
-            this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
-            // 
             // frmManageTestTypes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FloralWhite;
             this.ClientSize = new System.Drawing.Size(699, 532);
             this.Controls.Add(this.lblNumOfRecords);
             this.Controls.Add(this.label2);
@@ -139,7 +140,9 @@
             this.Controls.Add(this.dgvTestTypes);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pbPersonImage);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmManageTestTypes";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Manage Tests Types";
             this.Load += new System.EventHandler(this.frmManageTestTypes_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvTestTypes)).EndInit();

@@ -311,7 +311,7 @@
             // 
             this.lblName.AutoSize = true;
             this.lblName.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.lblName.ForeColor = System.Drawing.Color.Teal;
             this.lblName.Location = new System.Drawing.Point(220, 63);
             this.lblName.Name = "lblName";
             this.lblName.Size = new System.Drawing.Size(50, 21);

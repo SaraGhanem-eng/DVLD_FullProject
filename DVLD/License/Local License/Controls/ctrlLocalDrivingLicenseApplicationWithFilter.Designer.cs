@@ -33,7 +33,7 @@
             this.btnSearch = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.txtFilter = new System.Windows.Forms.TextBox();
-            this.ctrlShowLocalDrivingLicense1 = new DVLD.License.Local_License.Controls.ctrlShowLocalDrivingLicense();
+            this.ctrlShowLocalDrivingLicense1 = new global::DVLD.License.Local_License.Controls.ctrlShowLocalDrivingLicense();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.gbFilterLicense.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();

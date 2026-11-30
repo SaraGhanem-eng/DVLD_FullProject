@@ -403,6 +403,7 @@
             this.ctrlLocalDrivingLicenseApplicationWithFilter1.Name = "ctrlLocalDrivingLicenseApplicationWithFilter1";
             this.ctrlLocalDrivingLicenseApplicationWithFilter1.Size = new System.Drawing.Size(814, 436);
             this.ctrlLocalDrivingLicenseApplicationWithFilter1.TabIndex = 50;
+            this.ctrlLocalDrivingLicenseApplicationWithFilter1.Load += new System.EventHandler(this.ctrlLocalDrivingLicenseApplicationWithFilter1_Load);
             // 
             // btnIssue
             // 
@@ -441,6 +442,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
+            this.BackColor = System.Drawing.Color.FloralWhite;
             this.ClientSize = new System.Drawing.Size(817, 696);
             this.Controls.Add(this.llShowLicenseInfo);
             this.Controls.Add(this.llShowLicenseHistory);
@@ -449,7 +451,9 @@
             this.Controls.Add(this.btnIssue);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.label1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmIssueInternationalDrivingLicense";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Issue International Driving License";
             this.Load += new System.EventHandler(this.frmIssueInternationalDrivingLicense_Load);
             this.gpApplicationInfo.ResumeLayout(false);

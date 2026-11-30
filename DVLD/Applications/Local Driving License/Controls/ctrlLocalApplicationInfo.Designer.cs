@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.ctrlApplicationInfo1 = new DVLD.Applications.Controls.ctrlApplicationInfo();
+            this.ctrlApplicationInfo1 = new global::DVLD.Applications.Controls.ctrlApplicationInfo();
             this.gpDrivingLicenseApplicationInfo = new System.Windows.Forms.GroupBox();
             this.llShowLicenceInfo = new System.Windows.Forms.LinkLabel();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();

@@ -56,11 +56,11 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label1.Location = new System.Drawing.Point(554, 188);
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.Teal;
+            this.label1.Location = new System.Drawing.Point(517, 159);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(190, 32);
+            this.label1.Size = new System.Drawing.Size(230, 40);
             this.label1.TabIndex = 1;
             this.label1.Text = "Manage People";
             // 
@@ -68,7 +68,7 @@
             // 
             this.dgvPeople.AllowUserToAddRows = false;
             this.dgvPeople.AllowUserToDeleteRows = false;
-            this.dgvPeople.BackgroundColor = System.Drawing.SystemColors.ButtonFace;
+            this.dgvPeople.BackgroundColor = System.Drawing.Color.FloralWhite;
             this.dgvPeople.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvPeople.ContextMenuStrip = this.cmsManagePeople;
             this.dgvPeople.Location = new System.Drawing.Point(4, 223);
@@ -173,10 +173,10 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.Location = new System.Drawing.Point(6, 157);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(78, 21);
+            this.label3.Size = new System.Drawing.Size(98, 24);
             this.label3.TabIndex = 7;
             this.label3.Text = "Filter By :";
             // 
@@ -197,7 +197,7 @@
             "Gender",
             "Phone",
             "Email"});
-            this.cbFilterBy.Location = new System.Drawing.Point(90, 160);
+            this.cbFilterBy.Location = new System.Drawing.Point(102, 159);
             this.cbFilterBy.Name = "cbFilterBy";
             this.cbFilterBy.Size = new System.Drawing.Size(121, 25);
             this.cbFilterBy.TabIndex = 8;
@@ -207,7 +207,7 @@
             // 
             this.txtFilterBy.Enabled = false;
             this.txtFilterBy.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtFilterBy.Location = new System.Drawing.Point(229, 159);
+            this.txtFilterBy.Location = new System.Drawing.Point(239, 159);
             this.txtFilterBy.Name = "txtFilterBy";
             this.txtFilterBy.Size = new System.Drawing.Size(178, 28);
             this.txtFilterBy.TabIndex = 9;
@@ -237,7 +237,7 @@
             this.btnAddNewPerson.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAddNewPerson.Location = new System.Drawing.Point(1076, 170);
             this.btnAddNewPerson.Name = "btnAddNewPerson";
-            this.btnAddNewPerson.Size = new System.Drawing.Size(66, 37);
+            this.btnAddNewPerson.Size = new System.Drawing.Size(66, 47);
             this.btnAddNewPerson.TabIndex = 5;
             this.btnAddNewPerson.UseVisualStyleBackColor = true;
             this.btnAddNewPerson.Click += new System.EventHandler(this.btnAddNewPerson_Click);
@@ -250,7 +250,7 @@
             this.pbPersonImage.Location = new System.Drawing.Point(537, -2);
             this.pbPersonImage.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pbPersonImage.Name = "pbPersonImage";
-            this.pbPersonImage.Size = new System.Drawing.Size(220, 189);
+            this.pbPersonImage.Size = new System.Drawing.Size(195, 156);
             this.pbPersonImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pbPersonImage.TabIndex = 87;
             this.pbPersonImage.TabStop = false;
@@ -259,7 +259,9 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FloralWhite;
             this.ClientSize = new System.Drawing.Size(1154, 554);
+            this.ContextMenuStrip = this.cmsManagePeople;
             this.Controls.Add(this.pbPersonImage);
             this.Controls.Add(this.txtFilterBy);
             this.Controls.Add(this.cbFilterBy);
@@ -270,7 +272,9 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.dgvPeople);
             this.Controls.Add(this.label1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmManagePeople";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Manage People";
             this.Load += new System.EventHandler(this.frmManagePeople_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvPeople)).EndInit();

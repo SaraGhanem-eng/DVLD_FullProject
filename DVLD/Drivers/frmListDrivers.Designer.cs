@@ -103,7 +103,7 @@
             this.dgvDrivers.AllowUserToAddRows = false;
             this.dgvDrivers.AllowUserToDeleteRows = false;
             this.dgvDrivers.AllowUserToResizeRows = false;
-            this.dgvDrivers.BackgroundColor = System.Drawing.Color.White;
+            this.dgvDrivers.BackgroundColor = System.Drawing.Color.FloralWhite;
             this.dgvDrivers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvDrivers.ContextMenuStrip = this.cmsDrivers;
             this.dgvDrivers.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
@@ -132,7 +132,7 @@
             this.toolStripSeparator1,
             this.showPersonLicenseHistoryToolStripMenuItem});
             this.cmsDrivers.Name = "contextMenuStrip1";
-            this.cmsDrivers.Size = new System.Drawing.Size(242, 86);
+            this.cmsDrivers.Size = new System.Drawing.Size(242, 108);
             // 
             // showDetailsToolStripMenuItem
             // 
@@ -214,7 +214,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.White;
+            this.BackColor = System.Drawing.Color.FloralWhite;
             this.ClientSize = new System.Drawing.Size(807, 487);
             this.Controls.Add(this.lblCount);
             this.Controls.Add(this.label4);
@@ -226,7 +226,9 @@
             this.Controls.Add(this.label1);
             this.Controls.Add(this.dgvDrivers);
             this.Controls.Add(pictureBox1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmListDrivers";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "List Drivers";
             this.Load += new System.EventHandler(this.frmListDrivers_Load);
             ((System.ComponentModel.ISupportInitialize)(pictureBox1)).EndInit();
