@@ -86,7 +86,8 @@ namespace DVLD.Applications.Renew_License
             llShowLicenseHistory.Enabled = true;
 
             int DefaultValidityLength = Oldlicense.LicenseClassIfo.DefaultValidityLength;
-            lblExpirationDate.Text = clsFormat.GetDateString(DateTime.Now.AddYears(DefaultValidityLength));
+            lblExpirationDate.Text = clsFormat.GetDateString(Oldlicense.ExpirationDate);
+            lblIssueDate.Text = clsFormat.GetDateString(Oldlicense.IssueDate);
             lblLicenseFees.Text = Oldlicense.LicenseClassIfo.ClassFees.ToString();
             lblTotalFees.Text = (Convert.ToSingle(lblApplicationFees.Text) + Convert.ToSingle(lblLicenseFees.Text)).ToString();
             txtNotes.Text = Oldlicense.Notes;
