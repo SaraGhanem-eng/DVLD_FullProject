@@ -773,7 +773,7 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="License\Controls\" />
-    <Folder Include="License\InternationalLicense\Controls\" />
+    <Folder Include="License\InternationalLicense\" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\License View 327.png" />
