@@ -12,6 +12,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static DVLD.Business.clsLicense;
 
 namespace DVLD.Applications.Renew_License
 {
@@ -135,6 +136,11 @@ namespace DVLD.Applications.Renew_License
         {
             frmShowPersonLicenseHistory frm = new frmShowPersonLicenseHistory(_PersonID);
             frm.ShowDialog();
+        }
+
+        private void ctrlLocalDrivingLicenseApplicationWithFilter1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

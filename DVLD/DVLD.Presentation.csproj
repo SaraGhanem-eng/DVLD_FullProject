@@ -111,11 +111,23 @@
     <Compile Include="Applications\Local Driving License\frmShowLocalApplicationInfo.Designer.cs">
       <DependentUpon>frmShowLocalApplicationInfo.cs</DependentUpon>
     </Compile>
+    <Compile Include="Applications\Release Detained License\frmReleaseDetainedLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Release Detained License\frmReleaseDetainedLicense.Designer.cs">
+      <DependentUpon>frmReleaseDetainedLicense.cs</DependentUpon>
+    </Compile>
     <Compile Include="Applications\Renew License\frmRenewDrivingLicense.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Applications\Renew License\frmRenewDrivingLicense.Designer.cs">
       <DependentUpon>frmRenewDrivingLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Replace Lost Or Damaged License\frmReplacementForLostOrDamagedLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Replace Lost Or Damaged License\frmReplacementForLostOrDamagedLicense.Designer.cs">
+      <DependentUpon>frmReplacementForLostOrDamagedLicense.cs</DependentUpon>
     </Compile>
     <Compile Include="Drivers\frmListDrivers.cs">
       <SubType>Form</SubType>
@@ -127,6 +139,18 @@
     <Compile Include="GLobal Classes\clsGlobalInfo.cs" />
     <Compile Include="GLobal Classes\clsUtil.cs" />
     <Compile Include="GLobal Classes\clsValidation.cs" />
+    <Compile Include="License\Detain License\frmDetainLicneseApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Detain License\frmDetainLicneseApplication.Designer.cs">
+      <DependentUpon>frmDetainLicneseApplication.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Detain License\frmListDetainedLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Detain License\frmListDetainedLicense.Designer.cs">
+      <DependentUpon>frmListDetainedLicense.cs</DependentUpon>
+    </Compile>
     <Compile Include="License\Local License\Controls\ctrlInternationalLicenseInfo.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -306,11 +330,23 @@
     <EmbeddedResource Include="Applications\Local Driving License\frmShowLocalApplicationInfo.resx">
       <DependentUpon>frmShowLocalApplicationInfo.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Applications\Release Detained License\frmReleaseDetainedLicense.resx">
+      <DependentUpon>frmReleaseDetainedLicense.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Applications\Renew License\frmRenewDrivingLicense.resx">
       <DependentUpon>frmRenewDrivingLicense.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Applications\Replace Lost Or Damaged License\frmReplacementForLostOrDamagedLicense.resx">
+      <DependentUpon>frmReplacementForLostOrDamagedLicense.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Drivers\frmListDrivers.resx">
       <DependentUpon>frmListDrivers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Detain License\frmDetainLicneseApplication.resx">
+      <DependentUpon>frmDetainLicneseApplication.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Detain License\frmListDetainedLicense.resx">
+      <DependentUpon>frmListDetainedLicense.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="License\Local License\Controls\ctrlInternationalLicenseInfo.resx">
       <DependentUpon>ctrlInternationalLicenseInfo.cs</DependentUpon>
@@ -736,8 +772,6 @@
     <None Include="Resources\License View 326.png" />
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Applications\Release Detained License\" />
-    <Folder Include="Applications\Replace Lost Or Damaged License\" />
     <Folder Include="License\Controls\" />
     <Folder Include="License\InternationalLicense\Controls\" />
   </ItemGroup>
@@ -791,6 +825,30 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Renew Driving License 321.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Damaged Driving License 32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Detain 321.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Release Detained License 32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Detain 512.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Detain 322.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Release Detained License 321.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Detain 64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Release Detained License 64.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

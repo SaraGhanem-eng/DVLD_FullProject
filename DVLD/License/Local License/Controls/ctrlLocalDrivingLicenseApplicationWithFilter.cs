@@ -52,7 +52,6 @@ namespace DVLD.License.Local_License.Controls
 
         private void ctrlLocalDrivingLicenseApplicationWithFilter_Load(object sender, EventArgs e)
         {
-            txtFilter.Clear();
             txtFilter.Focus();
         }
        

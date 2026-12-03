@@ -88,6 +88,7 @@
             this.ctrlLocalDrivingLicenseApplicationWithFilter1.Name = "ctrlLocalDrivingLicenseApplicationWithFilter1";
             this.ctrlLocalDrivingLicenseApplicationWithFilter1.Size = new System.Drawing.Size(814, 427);
             this.ctrlLocalDrivingLicenseApplicationWithFilter1.TabIndex = 52;
+            this.ctrlLocalDrivingLicenseApplicationWithFilter1.Load += new System.EventHandler(this.ctrlLocalDrivingLicenseApplicationWithFilter1_Load);
             // 
             // label1
             // 

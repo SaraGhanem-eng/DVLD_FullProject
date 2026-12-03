@@ -2,10 +2,13 @@
 using DVLD.Applications;
 using DVLD.Applications.International_Applications;
 using DVLD.Applications.Local_Driving_License;
+using DVLD.Applications.Release_Detained_License;
 using DVLD.Applications.Renew_License;
+using DVLD.Applications.Replace_Lost_Or_Damaged_License;
 using DVLD.Business;
 using DVLD.Drivers;
 using DVLD.GLobal_Classes;
+using DVLD.License.Detain_License;
 using DVLD.Login;
 using DVLD.Tests_Types;
 using DVLD.Users;
@@ -107,6 +110,31 @@ namespace DVLD
         private void renewDrivingLicenseToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Form frm = new frmRenewDrivingLicense();
+            frm.ShowDialog();
+        }
+
+        private void replaceForLostOrDamagedLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+            Form frm = new frmReplacementForLostOrDamagedLicense();
+            frm.ShowDialog();
+        }
+
+        private void detainLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Form frm = new frmDetainLicneseApplication();
+            frm.ShowDialog();
+        }
+
+        private void releaseDetainedLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+           Form frm = new frmReleaseDetainedLicense();
+            frm.ShowDialog();
+        }
+
+        private void manageDetainedLicensesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Form frm = new frmListDetainedLicense();
             frm.ShowDialog();
         }
     }
